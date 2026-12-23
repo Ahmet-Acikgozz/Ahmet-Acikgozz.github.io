@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — GPS Field Camera (Noexis)</title>
+  <style>
+    :root {
+      --bg: #0a0c0e;
+      --surface: #13171c;
+      --border: #262d35;
+      --text: #f3f5f7;
+      --muted: #9aa4b0;
+      --amber: #ffb400;
+      --green: #22c55e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 28px 18px 64px;
+    }
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--amber);
+      border-radius: 10px;
+      padding: 22px 22px 18px;
+      margin-bottom: 22px;
+    }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+    .brand {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: var(--amber);
+    }
+    .lang-switch {
+      display: inline-flex;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 3px;
+      gap: 4px;
+    }
+    .lang-switch button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-weight: 700;
+      font-size: 12.5px;
+      padding: 6px 12px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    .lang-switch button.active {
+      background: var(--amber);
+      color: #0a0c0e;
+    }
+    h1 {
+      margin: 4px 0 6px;
+      font-size: 24px;
+      line-height: 1.25;
+    }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      margin: 0;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px 22px;
+      margin-bottom: 14px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 16px;
+      color: var(--amber);
+      letter-spacing: 0.2px;
+    }
+    p { margin: 0 0 10px; color: var(--text); font-size: 14.5px; }
+    p:last-child { margin-bottom: 0; }
+    ul { margin: 6px 0 10px; padding-left: 20px; }
+    li { margin-bottom: 6px; font-size: 14.5px; color: var(--text); }
+    .highlight {
+      border-left: 3px solid var(--green);
+      background: rgba(34, 197, 94, 0.08);
+      padding: 12px 14px;
+      border-radius: 6px;
+      font-size: 14px;
+      margin-top: 8px;
+    }
+    a { color: var(--amber); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 13px;
+      color: var(--amber);
+    }
+    .hidden { display: none; }
+    footer {
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="topbar">
+        <div class="brand">NOEXIS · LEGAL &amp; PRIVACY</div>
+        <div class="lang-switch" role="tablist" aria-label="Language">
+          <button id="btn-en" class="active" type="button" onclick="setLang('en')">English</button>
+          <button id="btn-tr" type="button" onclick="setLang('tr')">Türkçe</button>
+        </div>
+      </div>
+      <h1 id="page-title">Privacy Policy — GPS Field Camera</h1>
+      <p class="meta" id="page-meta">
+        Developer: <strong>Noexis</strong> &middot; App ID: <code>com.noexis.gpsfieldcamera</code> &middot; Effective Date: December 23, 2026
+      </p>
+    </header>
+
+    <!-- ENGLISH SECTION -->
+    <main id="section-en">
+      <section class="card">
+        <h2>1. Overview &amp; Offline-First Commitment</h2>
+        <p>
+          <strong>GPS Field Camera</strong> (Turkish: <em>GPS Saha Kamerası</em>) is developed and published by <strong>Noexis</strong>.
+          The application is built with an <strong>offline-first</strong> architecture for field engineers, construction supervisors, real estate appraisers, surveyors, and inspection teams.
+        </p>
+        <div class="highlight">
+          <strong>Your photos, GPS coordinates, field notes, company logos, and PDF reports stay exclusively on your device.</strong>
+          Noexis does not upload, collect, store, or sell your field photos or location history on any Noexis server.
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>2. Device Permissions &amp; How They Are Used</h2>
+        <ul>
+          <li><strong>Camera:</strong> Used solely to capture field photos directly inside the app.</li>
+          <li><strong>Precise &amp; Approximate Location (While Using the App):</strong> Used to display live GPS coordinates, altitude, magnetic declination, and street address on the camera overlay, stamp watermarks onto captured photos, and display photo pins on project maps. The app does <strong>not</strong> track your location in the background.</li>
+          <li><strong>Motion &amp; Compass Sensors:</strong> Magnetometer and accelerometer data are processed strictly on-device to show compass bearing and the digital horizon level guide.</li>
+          <li><strong>Photos / Media Storage:</strong> Used to save stamped photos to your device gallery (optional) and to pick an optional company logo image for corporate watermarks and PDF headers.</li>
+          <li><strong>Internet Access:</strong> Used only for optional reverse geocoding (street address lookup), map tiles when viewing maps, in-app subscription verification, and displaying advertisements in the free tier.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Advertising (Google AdMob) &amp; GDPR / UMP Consent</h2>
+        <p>
+          To keep core features free, the free tier displays advertisements powered by <strong>Google AdMob</strong> (on project list/detail screens and periodically after exports; never on the live camera or map screens).
+        </p>
+        <p>
+          Google AdMob may collect and process device identifiers (such as Android Advertising ID), IP address, coarse location, app interaction, and diagnostic data to serve and measure ads in accordance with Google's policies.
+          Users in the EEA, UK, and Switzerland are presented with Google's User Messaging Platform (UMP) consent form before ad requests are made.
+        </p>
+        <p>
+          Learn more: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a> &middot;
+          <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">How Google uses AdMob data</a>.
+        </p>
+        <p>
+          Subscribing to <strong>Noexis Pro</strong> disables all advertisements in the app.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>4. Subscriptions (Noexis Pro)</h2>
+        <p>
+          Optional monthly (<code>pro_monthly</code>) and yearly (<code>pro_yearly</code>) subscriptions are processed entirely through <strong>Google Play Billing</strong> or <strong>Apple App Store</strong>.
+          Noexis never accesses or stores your credit card or banking information. Subscription status is cached locally on your device so Pro features remain available offline in the field.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>5. Map Tiles &amp; Reverse Geocoding</h2>
+        <p>
+          When you open a project map or resolve a street address while online, your device sends standard network requests directly to platform geocoding services (Android/iOS) or map tile providers (OpenStreetMap / Esri World Imagery), which receive your IP address and requested map region as part of normal web traffic.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>6. Data Retention &amp; Deletion</h2>
+        <p>
+          Because Noexis does not maintain user accounts or cloud databases for your project data, you have full control over your files at all times:
+        </p>
+        <ul>
+          <li>Delete individual photos, projects, or your company logo directly inside the app.</li>
+          <li>Remove all locally stored app settings and cached subscription state by clearing app data or uninstalling the app from your device.</li>
+          <li>Reset or opt out of personalized ads via your Android/iOS system privacy settings.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>7. Children's Privacy</h2>
+        <p>
+          GPS Field Camera is a professional field documentation tool and is not directed to children under the age of 13. We do not knowingly collect personal information from children.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>8. Changes &amp; Contact Us</h2>
+        <p>
+          We may update this Privacy Policy from time to time to reflect app improvements or legal requirements. Updates will be posted on this page with an updated effective date.
+        </p>
+        <p>
+          If you have any questions or privacy requests, please contact <strong>Noexis</strong> at:
+          <a href="mailto:noexis.dev@gmail.com">noexis.dev@gmail.com</a>
+        </p>
+      </section>
+    </main>
+
+    <!-- TURKISH SECTION -->
+    <main id="section-tr" class="hidden">
+      <section class="card">
+        <h2>1. Genel Bakış ve Çevrimdışı (Offline-First) Gizlilik Yaklaşımı</h2>
+        <p>
+          <strong>GPS Saha Kamerası</strong> (İngilizce: <em>GPS Field Camera</em>), <strong>Noexis</strong> tarafından geliştirilip yayınlanmaktadır.
+          Uygulama; inşaat şantiye şefleri, gayrimenkul değerleme uzmanları, harita mühendisleri ve saha ekipleri için <strong>çevrimdışı öncelikli (offline-first)</strong> olarak tasarlanmıştır.
+        </p>
+        <div class="highlight">
+          <strong>Çektiğiniz fotoğraflar, GPS koordinatları, saha notları, şirket logonuz ve PDF raporlarınız yalnızca kendi cihazınızda saklanır.</strong>
+          Noexis; fotoğraflarınızı veya konum geçmişinizi herhangi bir sunucuya yüklemez, toplamaz, saklamaz ve üçüncü taraflarla paylaşmaz.
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>2. Kullanılan Cihaz İzinleri ve Amaçları</h2>
+        <ul>
+          <li><strong>Kamera:</strong> Yalnızca uygulama içinde saha fotoğrafı çekmek için kullanılır.</li>
+          <li><strong>Hassas ve Yaklaşık Konum (Yalnızca Uygulama Kullanılırken):</strong> Canlı ekranda GPS koordinatı, rakım, manyetik sapma ve adres göstermek, fotoğraf filigranına basmak ve proje haritasında pin oluşturmak için kullanılır. Uygulama arka planda konum takibi <strong>yapmaz</strong>.</li>
+          <li><strong>Pusula ve Hareket Sensörleri:</strong> Manyetometre ve ivmeölçer verileri yalnızca cihaz içinde işlenerek pusula yönü ve dijital su terazisi çizgisini gösterir.</li>
+          <li><strong>Fotoğraflar / Galeri Erişimi:</strong> Damgalı fotoğrafları isteğe bağlı olarak cihaz galerisine kaydetmek ve kurumsal filigran için şirket logosu seçmek amacıyla kullanılır.</li>
+          <li><strong>İnternet Erişimi:</strong> Yalnızca isteğe bağlı adres çözümleme, harita karoları (uydu/sokak), uygulama içi abonelik doğrulaması ve ücretsiz sürümdeki reklam gösterimi için kullanılır.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Reklamlar (Google AdMob) ve GDPR / UMP Rıza Süreci</h2>
+        <p>
+          Temel özellikleri ücretsiz sunabilmek amacıyla ücretsiz katmanda <strong>Google AdMob</strong> reklamları gösterilir (proje ekranlarında ve belirli aralıklarla paylaşım sonrasında; canlı kamera ve harita ekranlarında reklam gösterilmez).
+        </p>
+        <p>
+          Google AdMob; reklam sunumu ve ölçümü için cihaz reklam kimliği (Advertising ID), IP adresi, yaklaşık konum ve teşhis verilerini Google politikaları çerçevesinde işleyebilir.
+          AB/AEA, Birleşik Krallık ve İsviçre kullanıcılarına reklam isteği öncesinde Google UMP rıza formu sunulur.
+        </p>
+        <p>
+          Detaylı bilgi: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik Politikası</a> &middot;
+          <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">Google AdMob Veri Kullanımı</a>.
+        </p>
+        <p>
+          <strong>Noexis Pro</strong> aboneliği ile uygulamadaki tüm reklamlar tamamen kaldırılır.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>4. Abonelikler (Noexis Pro)</h2>
+        <p>
+          İsteğe bağlı aylık (<code>pro_monthly</code>) ve yıllık (<code>pro_yearly</code>) abonelikler tamamen <strong>Google Play Faturalandırma</strong> veya <strong>Apple App Store</strong> altyapısı üzerinden işlenir.
+          Noexis kredi kartı veya ödeme bilgilerinize asla erişmez. Abonelik durumu, internetsiz arazide Pro özelliklerinin kesintisiz çalışması için cihazınızda yerel olarak önbelleklenir.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>5. Harita Karoları ve Adres Çözümleme</h2>
+        <p>
+          Çevrimiçi iken proje haritasını açtığınızda veya sokak adresi çözümlendiğinde cihazınız doğrudan platform adres servislerine veya harita sağlayıcılarına (OpenStreetMap / Esri World Imagery) standart ağ isteği gönderir.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>6. Veri Saklama ve Silme Haklarınız</h2>
+        <p>
+          Noexis, proje verileriniz için kullanıcı hesabı veya bulut veritabanı tutmadığından tüm kontrol sizdedir:
+        </p>
+        <ul>
+          <li>Uygulama içinden dilediğiniz fotoğrafı, projeyi veya şirket logosunu anında silebilirsiniz.</li>
+          <li>Uygulama verilerini temizleyerek veya uygulamayı kaldırarak cihazdaki tüm yerel ayar ve kayıtları kalıcı olarak silebilirsiniz.</li>
+          <li>Cihazınızın sistem gizlilik ayarlarından kişiselleştirilmiş reklamları kapatabilir veya reklam kimliğini sıfırlayabilirsiniz.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>7. Çocukların Gizliliği</h2>
+        <p>
+          GPS Saha Kamerası profesyonel saha belgelendirme aracıdır ve 13 yaşından küçük çocuklara yönelik değildir. Bilerek çocuklardan kişisel veri toplamayız.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>8. Güncellemeler ve İletişim</h2>
+        <p>
+          Bu Gizlilik Politikası zaman zaman güncellenebilir; güncel sürüm her zaman bu sayfada yürürlük tarihiyle birlikte yayınlanır.
+        </p>
+        <p>
+          Gizlilikle ilgili her türlü sorunuz için <strong>Noexis</strong> ile iletişime geçebilirsiniz:
+          <a href="mailto:noexis.dev@gmail.com">noexis.dev@gmail.com</a>
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2026 Noexis &middot; GPS Field Camera / GPS Saha Kamerası &middot; <a href="mailto:noexis.dev@gmail.com">noexis.dev@gmail.com</a>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      var isTr = lang === 'tr';
+      document.documentElement.lang = isTr ? 'tr' : 'en';
+      document.getElementById('section-en').classList.toggle('hidden', isTr);
+      document.getElementById('section-tr').classList.toggle('hidden', !isTr);
+      document.getElementById('btn-en').classList.toggle('active', !isTr);
+      document.getElementById('btn-tr').classList.toggle('active', isTr);
+      document.getElementById('page-title').textContent = isTr
+        ? 'Gizlilik Politikası — GPS Saha Kamerası'
+        : 'Privacy Policy — GPS Field Camera';
+      document.getElementById('page-meta').innerHTML = isTr
+        ? 'Geliştirici: <strong>Noexis</strong> &middot; Paket Kimliği: <code>com.noexis.gpsfieldcamera</code> &middot; Yürürlük Tarihi: 23 Aralık 2026'
+        : 'Developer: <strong>Noexis</strong> &middot; App ID: <code>com.noexis.gpsfieldcamera</code> &middot; Effective Date: December 23, 2026';
+    }
+    if ((navigator.language || '').toLowerCase().startsWith('tr')) {
+      setLang('tr');
+    }
+  </script>
+</body>
+</html>
